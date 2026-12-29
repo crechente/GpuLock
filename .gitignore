@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+history.log
+status.json
+status.tmp
+paused
+.env
